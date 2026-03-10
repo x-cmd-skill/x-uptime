@@ -143,6 +143,5 @@ effective_load = 3.2 / 4 = 0.8  # Still has capacity
 
 ## Related
 
-- [Back to x-cmd Skill](../../SKILL.md)
 - [x-cmd uptime module](https://x-cmd.com/mod/uptime)
 - Native `uptime(1)` manual page
